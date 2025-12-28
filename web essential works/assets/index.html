@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyShop - Premium E-Commerce Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="container-fluid px-4">
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <span class="navbar-brand" onclick="location.reload()">
+                    <i class="fas fa-shopping-bag"></i> MyShop
+                </span>
+                <div class="navbar-controls">
+                    <div class="search-wrapper">
+                        <input type="text" id="searchInput" class="search-input" placeholder="Search products...">
+                    </div>
+                    <button class="icon-btn" id="accountBtn" onclick="toggleAccount()">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="icon-btn" id="wishlistBtn" onclick="toggleWishlist()">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge-count" id="wishlistCount">0</span>
+                    </button>
+                    <button class="icon-btn" id="cartBtn" onclick="toggleCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge-count" id="cartCount">0</span>
+                    </button>
+                    <button class="icon-btn" id="themeToggle" onclick="toggleTheme()">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PREMIUM PARALLAX HERO ===== -->
+    <section class="hero-section">
+        <!-- Multi-layer parallax backgrounds -->
+        <div class="hero-bg-layer-1" id="heroBg1"></div>
+        <div class="hero-bg-layer-2" id="heroBg2"></div>
+        <div class="hero-bg-layer-3" id="heroBg3"></div>
+        <!-- parallax backgrounds -->
+        <div class="hero">
+            <div class="particles-container">
+                <!-- Add many particles with random positions via JS or server -->
+                <div class="particle particle--orb" style="top:10%; left:20%; animation-delay:1s;"></div>
+                <div class="particle particle--orb" style="top:70%; left:80%; animation-delay:3s;"></div>
+
+                <div class="particle particle--star" style="top:15%; left:40%; animation-delay:0.5s;"></div>
+                <div class="particle particle--star" style="top:60%; left:10%; animation-delay:1.2s;"></div>
+
+                <div class="particle particle--streak" style="top:5%; left:65%; animation-delay:2s;"></div>
+            </div>
+
+
+
+
+
+            <!-- Main content with staggered animations -->
+            <div class="hero-content">
+                <!-- Badge -->
+                <div class="hero-badge scroll-animate">
+                    <span>🔥 Trending Now</span>
+                </div>
+
+                <!-- Main heading with typewriter effect -->
+                <h1 class="hero-title" id="heroTitle">
+                    Welcome to <span class="gradient-text">MyShop</span>
+                    <span class="hero-subtitle">Premium Shopping Experience</span>
+                </h1>
+
+                <!-- Stats & CTA row -->
+                <div class="hero-stats-cta">
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="heroStat1">50k+</span>
+                            <span>Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="heroStat2">100k+</span>
+                            <span>Orders</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons - FIXED -->
+                    <div class="hero-buttons">
+                        <button class="hero-btn primary" onclick="scrollToSection('products')">
+                            Shop Now
+                        </button>
+                        <button class="hero-btn secondary" onclick="scrollToSection('features')">
+                            Explore Features
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Scroll indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-line"></div>
+                    <p>Scroll to discover</p>
+                </div>
+            </div>
+    </section>
+
+    <!-- ===== STATS SECTION ===== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item" style="animation-delay: 0s">
+                    <div class="stat-number" id="stat1">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item" style="animation-delay: 0.2s">
+                    <div class="stat-number" id="stat2">0</div>
+                    <div class="stat-label">Products Sold</div>
+                </div>
+                <div class="stat-item" style="animation-delay: 0.4s">
+                    <div class="stat-number" id="stat3">0</div>
+                    <div class="stat-label">Product Range</div>
+                </div>
+                <div class="stat-item" style="animation-delay: 0.6s">
+                    <div class="stat-number" id="stat4">0</div>
+                    <div class="stat-label">Years Active</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="features-header">
+                <h2>Why Choose MyShop?</h2>
+                <p>Experience the best online shopping with our premium features</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h4>Fast Shipping</h4>
+                    <p>Get your orders delivered quickly with our express shipping service.</p>
+                </div>
+
+                <div class="feature-card scroll-animate" style="animation-delay: 0.2s">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Secure Payment</h4>
+                    <p>Your transactions are 100% secure with encrypted payment gateway.</p>
+                </div>
+
+                <div class="feature-card scroll-animate" style="animation-delay: 0.4s">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h4>Easy Returns</h4>
+                    <p>30-day return policy with no questions asked. Shop with confidence.</p>
+                </div>
+
+                <div class="feature-card scroll-animate" style="animation-delay: 0.6s">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h4>24/7 Support</h4>
+                    <p>Our customer support team is always ready to help you anytime.</p>
+                </div>
+
+                <div class="feature-card scroll-animate" style="animation-delay: 0.8s">
+                    <div class="feature-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h4>Great Deals</h4>
+                    <p>Exclusive discounts and promo codes for our valued customers.</p>
+                </div>
+
+                <div class="feature-card scroll-animate" style="animation-delay: 1s">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Top Quality</h4>
+                    <p>Only verified sellers with premium quality products guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED CAROUSEL SECTION -->
+    <section class="carousel-section">
+        <div class="container">
+            <div class="carousel-header">
+                <h2>Featured Picks</h2>
+                <p style="color: var(--text-secondary); margin: 0;">
+                    Handpicked products just for you
+                </p>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-item-display" id="carouselDisplay">
+                    <div class="carousel-item-image">
+                        <img id="carouselImage" src="" alt="Featured product"
+                            style="width:100%;height:100%;object-fit:cover;border-radius:8px;">
+                    </div>
+                    <h3 class="carousel-item-name" id="carouselName"></h3>
+                    <p id="carouselDesc" style="color: var(--text-secondary); margin-bottom: 20px;"></p>
+                    <div class="carousel-item-price" id="carouselPrice"></div>
+                    <button class="btn btn-primary" onclick="addCarouselToCart()">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn" onclick="carouselPrev()">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <span style="align-self:center; font-size:0.9rem; color:var(--text-secondary);">
+                        <span id="carouselIndex">1</span> / <span id="carouselTotal">3</span>
+                    </span>
+                    <button class="carousel-btn" onclick="carouselNext()">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ===== PREMIUM PROMO SECTION ===== -->
+    <div class="container">
+        <div class="promo-section-premium">
+            <div class="promo-badge">
+                <i class="fas fa-fire"></i> Limited Time Offer
+            </div>
+
+            <h2 class="promo-title">🎉 Exclusive Deal Just For You!</h2>
+
+            <p class="promo-subtitle">Get ₹1000 OFF on your first purchase</p>
+
+            <div class="promo-code-box">
+                <div class="promo-code-display" onclick="copyPromoCode()" title="Click to copy">
+                    <span class="promo-code-text">WELCOME</span>
+                    <i class="fas fa-copy promo-copy-icon"></i>
+                </div>
+                <span class="promo-code-hint">Click to copy code</span>
+            </div>
+
+            <div class="promo-offer-details">
+                <div class="offer-item">
+                    <i class="fas fa-tag"></i>
+                    <span>₹1000 Discount</span>
+                </div>
+                <div class="offer-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Valid on All Items</span>
+                </div>
+                <div class="offer-item">
+                    <i class="fas fa-hourglass-end"></i>
+                    <span>Limited Time Only</span>
+                </div>
+            </div>
+
+            <div class="promo-actions">
+                <button class="promo-btn promo-btn-primary" onclick="scrollToSection('products-grid')">
+                    <i class="fas fa-shopping-bag"></i> Shop Now
+                </button>
+                <button class="promo-btn promo-btn-secondary" onclick="copyPromoCode()">
+                    <i class="fas fa-copy"></i> Copy Code
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===== ALL PRODUCTS SECTION ===== -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <!-- Filter & Sort Section -->
+            <div class="filter-section">
+                <h5 style="margin-bottom: 15px;">🔍 Filter by Category</h5>
+                <button class="filter-btn active" onclick="filterByCategory('all')">All Products</button>
+                <button class="filter-btn" onclick="filterByCategory('electronics')">Electronics</button>
+                <button class="filter-btn" onclick="filterByCategory('fashion')">Fashion</button>
+                <button class="filter-btn" onclick="filterByCategory('home')">Home & Garden</button>
+
+                <h5 style="margin-top: 20px; margin-bottom: 15px;">📊 Sort by</h5>
+                <button class="filter-btn" onclick="sortProducts('default')">Default</button>
+                <button class="filter-btn" onclick="sortProducts('price-low')">Price: Low to High</button>
+                <button class="filter-btn" onclick="sortProducts('price-high')">Price: High to Low</button>
+                <button class="filter-btn" onclick="sortProducts('rating')">Top Rated</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="products-grid" class="products-container"></div>
+        </div>
+
+        <!-- ===== PRODUCT DETAIL MODAL ===== -->
+        <div class="product-detail-modal" id="productDetailModal">
+            <div class="product-detail-header">
+                <h5 id="detailTitle" style="margin: 0;"><i class="fas fa-box"></i> Product Details</h5>
+                <button style="background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer;"
+                    onclick="closeProductModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="product-detail-content">
+                <!-- Gallery Section -->
+                <div class="gallery-section">
+                    <img id="mainImage" class="main-image" src="" alt="Product">
+                    <div class="gallery-thumbnails" id="thumbnailGallery"></div>
+                </div>
+
+                <!-- Details Section -->
+                <div class="details-section">
+                    <h1 class="product-title" id="detailName"></h1>
+
+                    <div class="product-rating-detail">
+                        <div id="detailRating"></div>
+                        <span id="detailReviews"></span>
+                    </div>
+
+                    <div class="price-section">
+                        <span class="price-current" id="detailCurrentPrice"></span>
+                        <span class="price-original" id="detailOriginalPrice"></span>
+                        <span class="price-discount" id="detailDiscount"></span>
+                    </div>
+
+                    <!-- Size & Color Selection -->
+                    <div class="size-color-section">
+                        <div class="selection-group">
+                            <label>📏 Select Size:</label>
+                            <div class="size-options" id="sizeOptions"></div>
+                        </div>
+                        <div class="selection-group">
+                            <label>🎨 Select Color:</label>
+                            <div class="color-options" id="colorOptions"></div>
+                        </div>
+                    </div>
+
+                    <!-- Specifications -->
+                    <div>
+                        <h6 style="color: var(--text-primary); margin-bottom: 10px;">📋 Specifications</h6>
+                        <div class="specs-section" id="specsGrid"></div>
+                    </div>
+
+                    <!-- Description -->
+                    <div>
+                        <h6 style="color: var(--text-primary); margin-bottom: 10px;">📝 Description</h6>
+                        <div class="description-section" id="descriptionText"></div>
+                    </div>
+
+                    <!-- Reviews -->
+                    <div class="reviews-section">
+                        <h6 style="color: var(--text-primary); margin-bottom: 15px;">⭐ Customer Reviews</h6>
+                        <div id="reviewsList"></div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="modal-actions">
+                        <button class="modal-action-btn btn-add-cart" onclick="addToCartFromModal()">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="modal-action-btn btn-wishlist-modal" onclick="addToWishlistFromModal()">
+                            <i class="fas fa-heart"></i> Wishlist
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CART MODAL ===== -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <h5 style="margin: 0;"><i class="fas fa-shopping-cart"></i> Shopping Cart</h5>
+                <button style="background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer;"
+                    onclick="toggleCart()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="cartItemsList" style="min-height: 300px;"></div>
+
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal:</span>
+                <span id="subtotal">₹0</span>
+            </div>
+
+            <!-- Promo code input row -->
+            <div class="summary-row">
+                <span>Promo code</span>
+                <div style="display: flex; gap: 8px;">
+                    <input id="promoCodeInput" type="text" class="form-control" placeholder="Enter code (e.g. WELCOME)">
+                    <button class="btn btn-primary btn-sm" onclick="applyPromoCode()">
+                        Apply
+                    </button>
+                </div>
+            </div>
+
+            <!-- Promo discount row -->
+            <div class="summary-row">
+                <span>Promo Discount:</span>
+                <span id="promoDiscount" style="color: var(--secondary-color);">-₹0</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Regular Discount:</span>
+                <span id="discount" style="color: var(--secondary-color);">-₹0</span>
+            </div>
+
+            <div class="summary-total">
+                Total: <span id="cartTotal">₹0</span>
+            </div>
+
+            <button class="checkout-btn" onclick="checkout()">
+                <i class="fas fa-credit-card"></i> Proceed to Checkout
+            </button>
+            <button class="clear-cart-btn" onclick="clearCart()">
+                <i class="fas fa-trash"></i> Clear Cart
+            </button>
+        </div>
+    </div>
+
+
+
+    <!-- ===== WISHLIST MODAL ===== -->
+    <div class="wishlist-modal" id="wishlistModal">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h5 style="margin: 0;"><i class="fas fa-heart"></i> My Wishlist</h5>
+            <button style="background: none; border: none; font-size: 1.5rem; cursor: pointer;"
+                onclick="toggleWishlist()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div id="wishlistItems"></div>
+    </div>
+
+    <!-- ===== OVERLAY ===== -->
+    <div class="overlay" id="overlay" onclick="closeAllModals()"></div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5><i class="fas fa-shopping-bag"></i> MyShop</h5>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Your ultimate destination for quality products and great
+                        deals.</p>
+                </div>
+                <div class="footer-section">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Customer Service</h5>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h5>Follow Us</h5>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#" style="font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/v_pragadish_" style="font-size: 1.5rem;" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/pragadish-v" style="font-size: 1.5rem;" target="_blank"><i
+                                class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MyShop. All rights reserved. | Crafted with <span style="color: #ef4444;">❤️</span> by
+                    Pragadish</p>
+            </div>
+        </div>
+    </footer>
