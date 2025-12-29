@@ -1,4 +1,4 @@
-<script>
+    <script>
         // ===== ADVANCED PARALLAX =====
         let ticking = false;
         window.addEventListener('scroll', () => {
@@ -112,20 +112,20 @@
                 name: 'Premium Wireless Headphones',
                 price: '₹4,999',
                 desc: 'High-quality sound with noise cancellation',
-                image: '1mainheadset.jpg'
+                image: 'assets/img/1mainheadset.jpg'
             },
             {
                 id: 4,
                 name: 'Trendy T-Shirt Collection',
                 price: '₹799',
                 desc: 'Comfortable cotton blend for everyday wear',
-                image: '4t.jpg'
+                image: 'assets/img/4t.jpg'
             },
             {
                 id: 2,
                 name: "Smart Watch Pro",
                 price: '₹9,999',
-                image: "assets/img/assets/img/2mainwatch.jpg",
+                image: "assets/img/2mainwatch.jpg",
                 description: "Advanced smartwatch with fitness tracking",
             }
         ];
@@ -227,7 +227,7 @@
                 price: 9999,
                 originalPrice: 14999,
                 category: "electronics",
-                image: "assets/img/2mainwatch.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/2mainwatch.jpg",
                 description: "Advanced smartwatch with fitness tracking",
                 longDescription: "Monitor your health with our Smart Watch Pro. Track heart rate, sleep, steps, and calories. Water-resistant design with vibrant AMOLED display.",
                 rating: 4.7,
@@ -256,7 +256,7 @@
                 price: 5499,
                 originalPrice: 8499,
                 category: "electronics",
-                image: "assets/img/3webcams.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/3webcams.jpg",
                 description: "Professional 4K webcam for streaming and calls",
                 longDescription: "Crystal clear 4K video quality for professional streaming. Auto-focus technology and built-in noise-cancelling microphone.",
                 rating: 4.4,
@@ -283,7 +283,7 @@
                 price: 799,
                 originalPrice: 1299,
                 category: "fashion",
-                image: "assets/img/4t.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/4t.jpg",
                 description: "Comfortable casual t-shirt for everyday wear",
                 longDescription: "Made from 100% organic cotton, this t-shirt is perfect for any casual occasion. Available in multiple colors and sizes.",
                 rating: 4.3,
@@ -312,7 +312,7 @@
                 price: 1599,
                 originalPrice: 2999,
                 category: "fashion",
-                image: "assets/img/5s.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/5s.jpg",
                 description: "UV protection sunglasses with polarized lenses",
                 longDescription: "Stylish sunglasses with 100% UV protection and polarized lenses. Reduces glare and protects your eyes from harmful rays.",
                 rating: 4.1,
@@ -336,7 +336,7 @@
                 price: 2499,
                 originalPrice: 4999,
                 category: "fashion",
-                image: "assets/img/6nikes.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/6nikes.jpg",
                 description: "Professional running shoes with cushioning",
                 longDescription: "Engineered for performance with advanced cushioning technology. Perfect for running, jogging, or casual wear.",
                 rating: 4.8,
@@ -366,7 +366,7 @@
                 price: 3499,
                 originalPrice: 5999,
                 category: "home",
-                image: "assets/img/7c.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/7c.jpg",
                 description: "Automatic coffee maker for perfect brew",
                 longDescription: "Brew perfect coffee every time with our automatic coffee maker. Programmable timer and keep-warm function.",
                 rating: 4.6,
@@ -393,7 +393,7 @@
                 price: 699,
                 originalPrice: 1299,
                 category: "home",
-                image: "assets/img/8pp.jpg?w=400&h=400&fit=crop",
+                image: "assets/img/8pp.jpg",
                 description: "Decorative ceramic plant pot set",
                 longDescription: "Beautiful ceramic plant pots in different sizes. Perfect for indoor plants and home decoration.",
                 rating: 4.4,
